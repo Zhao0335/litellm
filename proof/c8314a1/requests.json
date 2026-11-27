@@ -1,0 +1,33 @@
+{
+  "uiCommit": "c8314a1091e72627c9a29bd95fc127390c25fd0c",
+  "proxyVersion": "1.111.0",
+  "database": "PostgreSQL 18.3 with 80 synthetic spend records",
+  "timezone": "UTC",
+  "initialDisplay": "21 Nov, 00:00 - 27 Nov, 23:59",
+  "selectedDisplay": "19 Oct, 00:00 - 27 Nov, 23:59",
+  "initialRequest": {
+    "path": "/user/daily/activity/aggregated",
+    "query": {
+      "start_date": "2026-11-21",
+      "end_date": "2026-11-27",
+      "timezone": "0",
+      "include_current_utc_day": "true"
+    },
+    "status": 200,
+    "resultDays": 7,
+    "totalRequests": 140
+  },
+  "widerRequest": {
+    "path": "/user/daily/activity/aggregated",
+    "query": {
+      "start_date": "2026-10-19",
+      "end_date": "2026-11-27",
+      "timezone": "0",
+      "include_current_utc_day": "true"
+    },
+    "status": 200,
+    "resultDays": 40,
+    "totalRequests": 800
+  },
+  "pageErrors": []
+}
